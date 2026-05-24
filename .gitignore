@@ -1,0 +1,24 @@
+# UiPath specific
+.local/
+.screenshots/
+.tmh/
+.settings/
+.objects/
+*.nupkg
+*.log
+
+# Excel outputs
+TranslationOutput.xlsx
+~$*.xlsx
+
+# Environment
+.env
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# UiPath temporary files
+.uipath/.auth.json
+.uipath/.error_log
+.uipath/.telemetry.json
